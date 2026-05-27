@@ -7,7 +7,7 @@ export default function BrandPanel() {
       style={{ background: "#0d0b2c", minHeight: "100%" }}
     >
       {/* 3D B-mark image */}
-      <div className="relative z-10 w-full" style={{ aspectRatio: "1 / 1", margin: "-8% 0" }}>
+      <div className="relative z-10 w-full" style={{ aspectRatio: "1 / 1", margin: "-35% 0" }}>
         <Image
           src="/wimb-bmark-3d.png"
           alt="WIMB B-mark"

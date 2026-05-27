@@ -286,7 +286,9 @@ export default function FormPanel() {
       {/* Fine print */}
       <p className="mt-3 text-[11px] text-gray-400 text-center leading-relaxed">
         ₩6,500의 1회성 예약 결제이며, 정기 구독이 아닙니다.<br />
-        정식 출시 50% 할인은 적용 가능한 WIMB 유료 플랜에 제공됩니다.
+        정식 출시 50% 할인은 적용 가능한 WIMB 유료 플랜에 제공됩니다.<br />
+        베타 이용 권한이 제공되기 전에는 결제일로부터 7일 이내 환불을 요청할 수 있습니다.<br />
+        베타 이용 권한 또는 창립 크리에이터 혜택이 제공된 이후에는 환불이 제한될 수 있습니다.
       </p>
 
       {/* Legal links */}
